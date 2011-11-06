@@ -9,7 +9,8 @@ In these tests, SilkJS is about 90% as fast as Apache serving static files and c
 ## 50 Concurrent Requests
 
 
-```# ab -t 30 -k -c 50 http://localhost:9090/anchor.png
+```
+# ab -t 30 -k -c 50 http://localhost:9090/anchor.png
 
 This is ApacheBench, Version 2.3 <$Revision: 655654 $>
 Copyright 1996 Adam Twiss, Zeus Technology Ltd, http://www.zeustech.net/
@@ -66,11 +67,13 @@ Percentage of the requests served within a certain time (ms)
   98%      8
   99%     10
  100%     42 (longest request)
-#```
+#
+```
 
 ## 5000 Concurrent Requests
 
-```# ab -t 30 -c 5000 -k http://localhost:9090/anchor.png
+```
+# ab -t 30 -c 5000 -k http://localhost:9090/anchor.png
 This is ApacheBench, Version 2.3 <$Revision: 655654 $>
 Copyright 1996 Adam Twiss, Zeus Technology Ltd, http://www.zeustech.net/
 Licensed to The Apache Software Foundation, http://www.apache.org/
@@ -126,11 +129,13 @@ Percentage of the requests served within a certain time (ms)
   98%     34
   99%     60
  100%    335 (longest request)
-#```
+#
+```
 
 ## 20000 Concurrent Requests
 
-```# ab -t 30 -c 20000 -k http://localhost:9090/sprite.png
+```
+# ab -t 30 -c 20000 -k http://localhost:9090/sprite.png
 This is ApacheBench, Version 2.3 <$Revision: 655654 $>
 Copyright 1996 Adam Twiss, Zeus Technology Ltd, http://www.zeustech.net/
 Licensed to The Apache Software Foundation, http://www.apache.org/
@@ -186,11 +191,13 @@ Percentage of the requests served within a certain time (ms)
   98%    204
   99%    283
  100%   1432 (longest request)
-#```
+#
+```
 
 # Comparing with NodeJS and Apache
 
-```In the below benchmarks,
+```
+In the below benchmarks,
 
 Apache:
 
@@ -334,4 +341,5 @@ Percentage of the requests served within a certain time (ms)
 
 $ node --version
 v0.4.8
-$```
+$
+```
