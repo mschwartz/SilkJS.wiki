@@ -4,5 +4,16 @@ SilkJS is a C++ program that links with the Google V8 JavaScript engine and seve
 
 Running SilkJS is as simple:
 
-`path_to/SilkJS some_javascript_file.js
-`
+`path_to/SilkJS some_javascript_file.js`
+
+SilkJS simple loads and compiles the specified JavaScript file, then calls a main() function provided by the JavaScript program.  If additional arguments are passed on the command line after the main JavaScript file, they are passed to the main() function.
+
+It's as simple as that!
+
+SilkJS is not NodeJS.  It merely provides the "glue" to the operating system and other library functions to make them callable from your JavaScript program.  
+
+SilkJS does include a very fast pre-fork model HTTP server written almost entirely in JavaScript.  The HTTP server has remarkable performance characteristics.  It is several times faster than NodeJS at serving static files, and faster than Apache + PHP (5.3) when running simple "hello, world" requests.  SilkJS/HTTP most certainly will outperform Apache + PHPonce the application is a real-world useful one.
+
+A great deal of time has been spent on performance.  SilkJS includes MySQL glue that is much faster than PHP, for example.
+
+If you do want a server-side JavaScript solution that uses V8, is very fast, and doesn't require you to write "nested callback hell" style code, then give SilkJS a look.
