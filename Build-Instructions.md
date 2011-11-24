@@ -55,3 +55,15 @@ First install Xcode from the App Store.  It's free.
 Next, install the command line binary version of SubVersion from this page:
 http://www.wandisco.com/subversion/download#osx
 
+Make sure to edit your ~/.profile to include this line at the end:
+    export PATH=/opt/subversion/bin:$PATH
+
+Then close and open your shell window again.
+
+1. cd ~
+2. mkdir src
+3. cd src
+4. svn checkout http://v8.googlecode.com/svn/trunk/ v8-read-only
+5. cd v8-read-only
+6. make dependencies
+7. GYP_GENERATORS=make make x64.release  (can do make ia32.release for 32-bit version)
