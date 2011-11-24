@@ -67,3 +67,6 @@ Then close and open your shell window again.
 5. cd v8-read-only
 6. make dependencies
 7. GYP_GENERATORS=make make x64.release  (can do make ia32.release for 32-bit version)
+
+The build fails after step 7, but the libraries are built.  Continue:
+
