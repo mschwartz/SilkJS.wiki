@@ -18,5 +18,15 @@ http://code.google.com/p/v8/wiki/BuildingWithGYP
 7. make dependencies
 8. make x64.release  (can do make ia32.release for 32-bit version)
 9. cd ~/src
+10. sudo apt-get install git
+11. git clone git@github.com:mschwartz/SilkJS.git SilkJS
+
+The following prerequisites must be installed before building SilkJS:
+
+1. sudo apt-get install libmm-dev
+2. sudo apt-get install libmysqlclient-dev
+3. sudo apt-get install libgd2-xpm-dev
+4. sudo apt-get install libncurses5-dev
+5. sudo apt-get install libssl-dev
 
 ## Building for OSX
