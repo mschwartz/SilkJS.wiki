@@ -76,8 +76,29 @@ The build fails after step 7, but the libraries are built.  Continue:
 Building the dependent libraries:
 
 10. download mm_1.4.2.orig.tar.gz to your ~/src directory
-11. tar xzvfp mm_1.4.2.orig.tar.gz
+11. cd ~/src && tar xzvfp mm_1.4.2.orig.tar.gz
 12. cd mm-1.4.2
 13. ./configure
 14. make
-15 sudo make install
+15. sudo make install
+
+16. download mysql-5.1.58.tar.gz to your ~/src directory
+17. cd ~/src && tar xzvfp mysql-5.1.58.tar.gz
+18. cd mysql-5.1.58
+19. ./configure
+20. make
+21. sudo make install
+
+22. download libjpeg8_8b.orig.tar.gz to your ~/src directory
+23. cd ~/src && tar xzvfp libjpeg8_8b.orig.tar.gz
+24. cd jpeg-8b
+25. ./configure
+26. make
+27. sudo make install
+
+28. download libgd2_2.0.36~rc1~dfsg.orig.tar.gz to your ~/src directory
+29. cd ~/src && tar xzvfp libgd2_2.0.36~rc1~dfsg.orig.tar.gz
+30. cd libgd2_2.0.36~rc1~dfsg.orig.tar.gz
+31. ./configure
+32. make
+33. sudo make install
