@@ -48,6 +48,10 @@ Building for OSX is much more complicated, and there may be some issues with the
 According to the gyp build instructions page (for v8):
     "trying to build x64 targets on Mac currently fails."
 
-Until this is fixed, I am able to create binary builds for OSX using an older version of v8 and scons.
+That said...
 
+First install Xcode from the App Store.  It's free.
+
+Next, install the command line binary version of SubVersion from this page:
+http://www.wandisco.com/subversion/download#osx
 
