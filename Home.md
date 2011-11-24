@@ -18,7 +18,6 @@ A great deal of time has been spent on performance.  SilkJS includes MySQL glue 
 
 If you do want a server-side JavaScript solution that uses V8, is very fast, and doesn't require you to write "nested callback hell" style code, then give SilkJS a look.
 
-* Building SilkJS:
-* https://github.com/mschwartz/SilkJS/wiki/Build-Instructions
-* SilkJS HTTP Benchmarks:
-* https://github.com/mschwartz/SilkJS/wiki/HTTPD-Benchmarks
+## Links
+* Building SilkJS https://github.com/mschwartz/SilkJS/wiki/Build-Instructions
+* SilkJS HTTP Benchmarks https://github.com/mschwartz/SilkJS/wiki/HTTPD-Benchmarks
