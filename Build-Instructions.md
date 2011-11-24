@@ -73,3 +73,11 @@ The build fails after step 7, but the libraries are built.  Continue:
 8. cd ~/src
 9. git clone git@github.com:mschwartz/SilkJS.git SilkJS
 
+Building the dependent libraries:
+
+10. download mm_1.4.2.orig.tar.gz to your ~/src directory
+11. tar xzvfp mm_1.4.2.orig.tar.gz
+12. cd mm-1.4.2
+13. ./configure
+14. make
+15 sudo make install
