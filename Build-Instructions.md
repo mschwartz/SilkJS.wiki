@@ -60,45 +60,54 @@ Make sure to edit your ~/.profile to include this line at the end:
 
 Then close and open your shell window again.
 
+### Prerequisites
+ 
 1. cd ~
 2. mkdir src
-3. cd src
-4. svn checkout http://v8.googlecode.com/svn/trunk/ v8-read-only
-5. cd v8-read-only
-6. make dependencies
-7. GYP_GENERATORS=make make x64.release  (can do make ia32.release for 32-bit version)
-
-The build fails after step 7, but the libraries are built.  Continue:
-
-8. cd ~/src
-9. git clone git@github.com:mschwartz/SilkJS.git SilkJS
+3. download scons-2.1.0.tar.gz from http://scons.org to your ~/src directory
+3. cd src && tar xzvfp scons-2.1.0.tar.gz
+4. cd scons-2.1.0
+5. sudo python setup.py install
 
 Building the dependent libraries:
 
-10. download mm_1.4.2.orig.tar.gz to your ~/src directory
-11. cd ~/src && tar xzvfp mm_1.4.2.orig.tar.gz
-12. cd mm-1.4.2
-13. ./configure
-14. make
-15. sudo make install
+6. download mm_1.4.2.orig.tar.gz to your ~/src directory
+7. cd ~/src && tar xzvfp mm_1.4.2.orig.tar.gz
+8. cd mm-1.4.2
+9. ./configure
+10. make
+11. sudo make install
 
-16. download mysql-5.1.58.tar.gz to your ~/src directory
-17. cd ~/src && tar xzvfp mysql-5.1.58.tar.gz
-18. cd mysql-5.1.58
-19. ./configure
-20. make
-21. sudo make install
+12. download mysql-5.1.58.tar.gz to your ~/src directory
+13. cd ~/src && tar xzvfp mysql-5.1.58.tar.gz
+14. cd mysql-5.1.58
+15. ./configure
+16. make
+17. sudo make install
 
-22. download libjpeg8_8b.orig.tar.gz to your ~/src directory
-23. cd ~/src && tar xzvfp libjpeg8_8b.orig.tar.gz
-24. cd jpeg-8b
-25. ./configure
-26. make
-27. sudo make install
+18. download libjpeg8_8b.orig.tar.gz to your ~/src directory
+19. cd ~/src && tar xzvfp libjpeg8_8b.orig.tar.gz
+20. cd jpeg-8b
+21. ./configure
+22. make
+23. sudo make install
 
-28. download libgd2_2.0.36~rc1~dfsg.orig.tar.gz to your ~/src directory
-29. cd ~/src && tar xzvfp libgd2_2.0.36~rc1~dfsg.orig.tar.gz
-30. cd libgd2_2.0.36~rc1~dfsg.orig.tar.gz
-31. ./configure
-32. make
-33. sudo make install
+24. download libgd2_2.0.36~rc1~dfsg.orig.tar.gz to your ~/src directory
+25. cd ~/src && tar xzvfp libgd2_2.0.36~rc1~dfsg.orig.tar.gz
+26. cd libgd2_2.0.36~rc1~dfsg.orig.tar.gz
+27. ./configure
+28. make
+29. sudo make install
+
+### Build V8
+
+1. svn checkout http://v8.googlecode.com/svn/trunk/ v8-read-only
+2. cd v8-read-only
+3. scons arch=x64
+
+### Build SilkJS
+
+1. git clone git@github.com:mschwartz/SilkJS.git SilkJS
+2. cd SilkJS
+3. make -f Makefile.osx
+
