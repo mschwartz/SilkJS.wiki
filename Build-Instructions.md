@@ -69,6 +69,8 @@ http://www.wandisco.com/subversion/download#osx
 
 ### Build the dependent libraries
 
+These are all available at https://github.com/mschwartz/SilkJS/downloads
+
 1. download mm_1.4.2.orig.tar.gz to your ~/src directory
 2. cd ~/src && tar xzvfp mm_1.4.2.orig.tar.gz
 3. cd mm-1.4.2
