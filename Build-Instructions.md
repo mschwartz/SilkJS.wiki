@@ -28,5 +28,26 @@ The following prerequisites must be installed before building SilkJS:
 3. sudo apt-get install libgd2-xpm-dev
 4. sudo apt-get install libncurses5-dev
 5. sudo apt-get install libssl-dev
+6. sudo apt-get install apache2-util
+
+The apache2-util package installs the ab program, which can be used to benchmark SilkJS and other HTTP servers.
+
+SilkJS should now build:
+
+1. cd ~/src/SilkJS
+2. make
+
+To see it works:
+1. ./SilkJS httpd/main.js
+2. ab -t 30 -c 50 -k http://localhost:9090/anchor.png
 
 ## Building for OSX
+
+Building for OSX is much more complicated, and there may be some issues with the new gyp build system that prevent SilkJS from being built for OSX using gyp.
+
+According to the gyp build instructions page (for v8):
+    "trying to build x64 targets on Mac currently fails."
+
+Until this is fixed, I am able to create binary builds for OSX using an older version of v8 and scons.
+
+
