@@ -70,3 +70,6 @@ Then close and open your shell window again.
 
 The build fails after step 7, but the libraries are built.  Continue:
 
+8. cd ~/src
+9. git clone git@github.com:mschwartz/SilkJS.git SilkJS
+
