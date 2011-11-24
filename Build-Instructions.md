@@ -50,24 +50,22 @@ According to the gyp build instructions page (for v8):
 
 That said...
 
-First install Xcode from the App Store.  It's free.
-
-Next, install the command line binary version of SubVersion from this page:
-http://www.wandisco.com/subversion/download#osx
-
-Make sure to edit your ~/.profile to include this line at the end:
-    export PATH=/opt/subversion/bin:$PATH
-
-Then close and open your shell window again.
 
 ### Prerequisites
  
-1. cd ~
-2. mkdir src
-3. download scons-2.1.0.tar.gz from http://scons.org to your ~/src directory
-3. cd src && tar xzvfp scons-2.1.0.tar.gz
-4. cd scons-2.1.0
-5. sudo python setup.py install
+1. Install Xcode from the App Store.  It's free.
+2. Install the command line binary version of SubVersion from this page:
+http://www.wandisco.com/subversion/download#osx
+3. Make sure to edit your ~/.profile to include this line at the end:
+    export PATH=/opt/subversion/bin:$PATH
+4. Close and open your shell window again.
+
+5. cd ~
+6. mkdir src
+7. download scons-2.1.0.tar.gz from http://scons.org to your ~/src directory
+8. cd src && tar xzvfp scons-2.1.0.tar.gz
+9. cd scons-2.1.0
+10. sudo python setup.py install
 
 ### Build the dependent libraries
 
