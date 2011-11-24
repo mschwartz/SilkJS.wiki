@@ -16,7 +16,7 @@ http://code.google.com/p/v8/wiki/BuildingWithGYP
 5. svn checkout http://v8.googlecode.com/svn/trunk/ v8-read-only
 6. cd v8-read-only
 7. make dependencies
-8. make x64.release  (can do make ia32.release for 32-bit version)
+8. GYP_GENERATORS=make make x64.release  (can do make ia32.release for 32-bit version)
 9. cd ~/src
 10. sudo apt-get install git
 11. git clone git@github.com:mschwartz/SilkJS.git SilkJS
