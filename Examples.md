@@ -13,6 +13,7 @@ systat.js is a handy system monitoring tool for technically minded webmasters.  
 In real-time, you can watch your CPU usage, memory usage, disk activity, and paging/swapping activities.  If you run this on a busy server, it will give you a good idea if your server is CPU bound, memory bound, disk bound, etc.
 
 While systat.js is running, it responds to the following keys:
+
 1. 1 = set refresh time to 1 second
 2. 2 = set refresh time to 2 seconds
 3. 3 = set refresh time to 3 seconds
