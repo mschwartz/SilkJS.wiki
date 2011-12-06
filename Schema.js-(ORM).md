@@ -1,6 +1,6 @@
 Something like:
 
-{{
+```javascript
 Schema.add({
   name: 'Users',
   fields: [
@@ -17,19 +17,19 @@ Schema.add({
     Schema.putOne({ username: 'admin', password: 'testing' });
   }
 });
-}}
+```
 
 It has a Schema.getSchemaExtJs() method that returns an object with each Schema you add() as an ExtJS 3.x Record, indexed by the Schema "name".
 
 It's object oriented as well:
-{{
+```javascript
 Schema.extend('Users', {
   name: 'ExtendedUsers',
   fields: [
    ...
   ]
 });
-}}
+```
 
 It'll create an ExtendedUsers table with all the Users table fields plus the ExtendedUsers table fields.
 
@@ -40,7 +40,7 @@ The Schema definitions can have an onLoad(o) and onPut(o) method.  The onPut() m
 The Schema.where() function is really slick, too.
 
 Consider Users table with field named usergroupId that you use to join with the UserGroups table:
-{{
+```javascript
 Schema.add({
    name: 'UserGroups',
    fields: [
@@ -49,30 +49,30 @@ Schema.add({
   ],
   primaryKey: 'usergroupId'
 });
-}}
+```
 
 So you can generate a "WHERE" clause for an object that looks like this:
 
-{{
+```javascript
 var o = { username: 'admin', usergroupId: 1 };
 var where = Schema.where('Users', o);
-}}
+```
 
 Or to do the join:
 
-{{
+```javascript
 var where = Schema.where('Users', o).concat(Schema.where('UserGroups', o);
 var query = "SELECT * FROM Users,UserGroups WHERE " + where.join(' and');
 var result = SQL.getDataRow(query);
-}}
+```
 
 Schema.putOne() takes a full or partial object.  Any fields in the schema but not in the partial object are filled in with appropriate defaults.  Like in the Users.onCreate method, a partial "User" record is passed to putOne() - not including userGroupId or userId fields...
 
 So for the result above:
-{{
+```javascript
 Schema.putOne('UserGroups', result);
 Schema.putOne('Users', result);
-}}
+```
 (stores to both tables)
 
 The neat thing about schemas is that you can add additional members to the field definitions.  Like "Show column in grid" flag, the name of a validation function, etc.  The Schema.js singleton just ignores those fields, but you can use them as you see fit.
