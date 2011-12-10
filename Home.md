@@ -23,6 +23,7 @@ See http://groups.google.com/group/silkjs
 
 ## Links
 * Building SilkJS https://github.com/mschwartz/SilkJS/wiki/Build-Instructions
+* SilkJS + HTTP https://github.com/mschwartz/SilkJS/wiki/SilkJS-+-HTTPD
 * SilkJS HTTP Benchmarks https://github.com/mschwartz/SilkJS/wiki/HTTPD-Benchmarks
 * Example Programs https://github.com/mschwartz/SilkJS/wiki/Examples
 * Schema.js (ORM) https://github.com/mschwartz/SilkJS/wiki/Schema.js-(ORM)
