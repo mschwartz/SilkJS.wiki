@@ -26,3 +26,4 @@ See http://groups.google.com/group/silkjs
 * SilkJS HTTP Benchmarks https://github.com/mschwartz/SilkJS/wiki/HTTPD-Benchmarks
 * Example Programs https://github.com/mschwartz/SilkJS/wiki/Examples
 * Schema.js (ORM) https://github.com/mschwartz/SilkJS/wiki/Schema.js-(ORM)
+* Templating Engines https://github.com/mschwartz/SilkJS/wiki/Templating-Engines
