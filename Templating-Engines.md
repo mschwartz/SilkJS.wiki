@@ -28,6 +28,10 @@ Jst is quite simple:
 
 3. Anything within <%= %> is a JavaScript expression.  The result of that expression is emitted to the output string.
 
+It seems to me that JST is quite flexible and powerful.  You can even invoke the markdown template engine from within it.  The drawback is that it uses both the "with" JavaScript construct and eval().  It's on my list to optimize its performance using v8.compileScript() and v8.runScript() methods.
+
+Example JST program, httpd/docroot/post.jst:
+
 ```javascript
 <%
 // JST program to test binary file upload, and standard form submit
