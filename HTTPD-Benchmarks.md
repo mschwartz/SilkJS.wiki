@@ -6,6 +6,7 @@ SilkJS HTTPD is fast.  Really fast.  It's also robust enough to handle 20,000 co
 
 marc wrote me:
 
+```
 Request per second results...
 
 silkjs = 26759 rps
@@ -19,6 +20,7 @@ use...
 
 ~ ps aux | grep silkjs | awk '{total += $6} END {print total}'
 2019868
+```
 
 ## My tests
 
