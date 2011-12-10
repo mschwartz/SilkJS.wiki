@@ -2,6 +2,26 @@
 
 SilkJS HTTPD is fast.  Really fast.  It's also robust enough to handle 20,000 concurrent requests (in theory).
 
+## Contributed tests
+
+marc wrote me:
+
+Request per second results...
+
+silkjs = 26759 rps
+lighttpd = 17183 rps (v1.4.29)
+nodejs = 2212 (v0.6.5 - single core, simple static server)
+
+CPU = i7-2630QM CPU @ 2.00GHz
+
+The only downside to this awesome result is the amount of ram in
+use...
+
+~ ps aux | grep silkjs | awk '{total += $6} END {print total}'
+2019868
+
+## My tests
+
 These tests were run on a Sager NP9281 laptop running Ubuntu.  Core i7 920 with 12G of RAM.
 
 In these tests, SilkJS is about 90% as fast as Apache serving static files and considerably faster than Apache and PHP 5.3 executing code and even faster when doing MySQL queries.
