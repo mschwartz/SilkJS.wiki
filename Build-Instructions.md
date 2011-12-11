@@ -19,7 +19,7 @@ http://code.google.com/p/v8/wiki/BuildingWithGYP
 8. GYP_GENERATORS=make make x64.release  (can do make ia32.release for 32-bit version)
 9. cd ~/src
 10. sudo apt-get install git
-11. git clone git@github.com:mschwartz/SilkJS.git SilkJS
+11. git clone https://github.com/mschwartz/SilkJS.git SilkJS
 
 The following prerequisites must be installed before building SilkJS:
 
