@@ -39,8 +39,9 @@ SilkJS should now build:
 1. cd ~/src/SilkJS
 2. make
 
-To see it works:
-1. ./SilkJS httpd/main.js
+To see it works:  
+  
+1. ./silkjs httpd/main.js  
 2. ab -t 30 -c 50 -k http://localhost:9090/anchor.png
 
 ## Building for OSX
