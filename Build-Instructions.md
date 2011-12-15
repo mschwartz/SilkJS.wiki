@@ -30,7 +30,7 @@ The following prerequisites must be installed before building SilkJS:
 3. sudo apt-get install libgd2-xpm-dev
 4. sudo apt-get install libncurses5-dev
 5. sudo apt-get install libssl-dev
-6. sudo apt-get install apache2-util
+6. sudo apt-get install apache2-utils
 
 The apache2-util package installs the ab program, which can be used to benchmark SilkJS and other HTTP servers.
 
