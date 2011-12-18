@@ -118,7 +118,7 @@ These are all available in the dependencies/ directory
 
 ### Build SilkJS
 
-1. git clone git@github.com:mschwartz/SilkJS.git SilkJS
+1. git clone http://github.com/mschwartz/SilkJS.git SilkJS
 2. cd SilkJS
 3. make -f Makefile.osx
 
