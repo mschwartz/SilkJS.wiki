@@ -73,35 +73,42 @@ http://www.wandisco.com/subversion/download#osx
 
 ### Build the dependent libraries
 
-These are all available at https://github.com/mschwartz/SilkJS/downloads
+These are all available in the dependencies/ directory
 
-1. download mm_1.4.2.orig.tar.gz to your ~/src directory
+1. copy mm_1.4.2.orig.tar.gz to your ~/src directory
 2. cd ~/src && tar xzvfp mm_1.4.2.orig.tar.gz
 3. cd mm-1.4.2
 4. ./configure
 5. make
 6. sudo make install
 
-7. download mysql-5.1.58.tar.gz to your ~/src directory
+7. copy mysql-5.1.58.tar.gz to your ~/src directory
 8. cd ~/src && tar xzvfp mysql-5.1.58.tar.gz
 9. cd mysql-5.1.58
 10. ./configure
 11. make
 12. sudo make install
 
-13. download libjpeg8_8b.orig.tar.gz to your ~/src directory
+13. copy libjpeg8_8b.orig.tar.gz to your ~/src directory
 14. cd ~/src && tar xzvfp libjpeg8_8b.orig.tar.gz
 15. cd jpeg-8b
 16. ./configure
 17. make
 18. sudo make install
 
-19. download libgd2_2.0.36~rc1~dfsg.orig.tar.gz to your ~/src directory
+19. copy libgd2_2.0.36~rc1~dfsg.orig.tar.gz to your ~/src directory
 20. cd ~/src && tar xzvfp libgd2_2.0.36~rc1~dfsg.orig.tar.gz
 21. cd libgd2_2.0.36~rc1~dfsg.orig.tar.gz
 22. ./configure
 23. make
 24. sudo make install
+
+25. copy sqlite3_3.7.7.orig.tar.gz to your ~/src directory
+26. cd ~/src && tar xzvfp sqlite3_3.7.7.orig.tar.gz
+27. cd sqlite3-3.7.7
+28. ./configure
+29. make
+30. sudo make install
 
 ### Build V8
 
