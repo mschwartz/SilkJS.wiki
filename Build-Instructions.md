@@ -28,6 +28,7 @@ The apache2-util package installs the ab program, which can be used to benchmark
 3. git clone https://github.com/mschwartz/SilkJS.git SilkJS
 
 SilkJS should now build:
+
 4. make
 
 To see it works:  
@@ -65,6 +66,7 @@ In the new shell window:
 7. git clone https://github.com/mschwartz/SilkJS.git SilkJS
 
 SilkJS should now build:
+
 8. make
 
 To see it works:  
