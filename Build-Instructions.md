@@ -4,22 +4,16 @@ Currently SilkJS builds on Ubuntu/Linux and Mac OSX.  Building for Ubuntu is rat
 
 NOTE: Some systems are configured for IPv6 in their /etc/hosts files (Mac OSX for one).  To run the ab tests, you will need to use http://127.0.0.1:9090/(whatever) instead of http://localhost:9090/(whatever)
 
+If you have feedback on the build process or these instructions, please email me at mykesx@gmail.com or post to the SilkJS google group.
+
 ## Building for Ubuntu
 
 These instructions are for Ubuntu Oneiric, though they will work for other versions of Ubuntu as well.  I like to build my C/C++ projects in my ~mschwartz/src directory.  Feel free to adapt these instructions to suit your preferences.
 
 The following prerequisites must be installed before building SilkJS:
 
-1. sudo apt-get install build-essential
-2. sudo apt-get install subversion
-3. sudo apt-get install git
-4. sudo apt-get install libmm-dev
-5. sudo apt-get install libmysqlclient-dev
-6. sudo apt-get install libgd2-xpm-dev
-7. sudo apt-get install libncurses5-dev
-8. sudo apt-get install libssl-dev
-9. sudo apt-get install libsqlite3-dev
-10. sudo apt-get install apache2-utils
+1. sudo apt-get install build-essential subversion git libmm-dev libmysqlclient-dev libgd2-xpm-dev libncurses5-dev libssl-dev libsqlite3-dev
+2. sudo apt-get install apache2-utils
 
 The apache2-util package installs the ab program, which can be used to benchmark SilkJS and other HTTP servers.
 
@@ -72,4 +66,5 @@ SilkJS should now build:
 To see it works:  
   
 1. ./silkjs httpd/main.js  
-2. ab -t 30 -c 50 -k http://localhost:9090/anchor.png
+2. point your browser at http://localhost:9090/
+
