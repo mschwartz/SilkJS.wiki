@@ -12,7 +12,7 @@ These instructions are for Ubuntu Oneiric, though they will work for other versi
 
 The following prerequisites must be installed before building SilkJS:
 
-1. sudo apt-get install build-essential subversion git libmm-dev libmysqlclient-dev libgd2-xpm-dev libncurses5-dev libssl-dev libsqlite3-dev
+1. sudo apt-get install build-essential subversion git libmm-dev libmysqlclient-dev libgd2-xpm-dev libncurses5-dev libssl-dev libsqlite3-dev libcurl4-openssl-dev
 2. sudo apt-get install apache2-utils
 
 The apache2-util package installs the ab program, which can be used to benchmark SilkJS and other HTTP servers.
