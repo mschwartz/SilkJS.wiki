@@ -111,7 +111,7 @@ global.main_action = () ->
 
 From the SilkJS top directory:
 
-./silkjs httpd/main.js coffee/main.coffee
+./silkjs httpd/main.js coffeescript/main.coffee
 
 Point your browser at http://localhost:9090/
 
