@@ -29,3 +29,4 @@ See http://groups.google.com/group/silkjs
 * Schema.js (ORM) https://github.com/mschwartz/SilkJS/wiki/Schema.js-(ORM)
 * Templating Engines https://github.com/mschwartz/SilkJS/wiki/Templating-Engines
 * CommonJS require implementation https://github.com/mschwartz/SilkJS/wiki/Require
+* CoffeeScript Support https://github.com/mschwartz/SilkJS/wiki/CoffeeScript
