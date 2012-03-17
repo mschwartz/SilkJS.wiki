@@ -21,6 +21,9 @@ If you do want a server-side JavaScript solution that uses V8, is very fast, and
 ## Support
 See http://groups.google.com/group/silkjs
 
+## Debugging
+See https://github.com/mschwartz/SilkJS/wiki/Debugging
+
 ## Links
 * Building SilkJS https://github.com/mschwartz/SilkJS/wiki/Build-Instructions
 * SilkJS + HTTP https://github.com/mschwartz/SilkJS/wiki/SilkJS-+-HTTPD
