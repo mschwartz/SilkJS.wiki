@@ -45,7 +45,7 @@ Schema.add({
    name: 'UserGroups',
    fields: [
     { name: 'usergroupId', type: 'int', autoIncrement: true },
-    { name: usergroupTitle', type: 'varchar', size: 64 }
+    { name: 'usergroupTitle', type: 'varchar', size: 64 }
   ],
   primaryKey: 'usergroupId'
 });
