@@ -33,6 +33,7 @@ See https://github.com/mschwartz/SilkJS/wiki/Debugging
 * Templating Engines https://github.com/mschwartz/SilkJS/wiki/Templating-Engines
 * CommonJS require implementation https://github.com/mschwartz/SilkJS/wiki/Require
 * CoffeeScript Support https://github.com/mschwartz/SilkJS/wiki/CoffeeScript
+* SilkJS in Action https://github.com/mschwartz/SilkJS/wiki/SilkJS-in-Action (Delete if you want)
 
 ## Related Projects
 
