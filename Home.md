@@ -39,6 +39,9 @@ See https://github.com/mschwartz/SilkJS/wiki/Debugging
 
 By GitHub user dorgan 
 
-I've ported jsmart(http://code.google.com/p/jsmart) over to work with SilkJS. It supports file based templates as well as MySQL based templates as well as "in-memory" template caching.
+I've ported jsmart(http://code.google.com/p/jsmart) over to work with SilkJS. It supports the following:
+* File based templates 
+* MySQL based templates 
+* "In-Memory" template caching
 
-* https://github.com/dorgan/jsmart-silk
+This fork can be found here: https://github.com/dorgan/jsmart-silk
