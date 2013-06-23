@@ -1,5 +1,11 @@
 # Building SilkJS
 
+NOTE: These instructions are somewhat obsolete, but may contain information you might find useful anyway.
+
+See the installation instructions at http://silkjs.net
+
+
+
 Currently SilkJS builds on Ubuntu/Linux and Mac OSX.  Building for Ubuntu is rather straightforward, thanks to the apt package management system.  Building for OSX is a bit more complicated as certain libraries SilkJS links against must also be built.
 
 NOTE: Some systems are configured for IPv6 in their /etc/hosts files (Mac OSX for one).  To run the ab tests, you will need to use http://127.0.0.1:9090/(whatever) instead of http://localhost:9090/(whatever)
