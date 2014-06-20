@@ -65,12 +65,5 @@ These functions have access to the global req and res objects and may call res.s
 
 The child.js file has a hash variable called contentTypes that maps file extensions to content type (mime type) and a handler to serve those types.  Feel free to add more types to this hash and handler functions to the HttpChild singleton.  I'll figure out a better way to extend this at some point :)
 
-## global silk object
-
-The global silk object currently contains one function that your custom application might want to use.  Normally with SilkJS, you include() your API .js files before the main() program is called, so they're initialized and ready to be called.  When developing for HTTP, you probably don't want to have to keep stopping and starting the server every time you change your source code to see the change in action.  
-
-If your additional .js files on the command line call silk.include() instead of include(), those files will be reloaded by the child process when a connection is accepted.  The effect of this is that you can edit and save your source files, hit reload in your browser, and see the change in action.  No restart of the server is required.  Note that if you change one file included with silk.include(), EVERY file included this way will be reloaded.  This is because they may have dependencies upon one another.
-
-
 
 
